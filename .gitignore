@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.chrome-profile*/
+tmp-meta/
+*.log
+.DS_Store
