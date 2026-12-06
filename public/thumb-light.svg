@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-label="Абстрактная выставка света">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5d7a5"/>
+      <stop offset=".5" stop-color="#e6a462"/>
+      <stop offset="1" stop-color="#a75b43"/>
+    </linearGradient>
+    <radialGradient id="orb" cx=".38" cy=".36" r=".65">
+      <stop offset="0" stop-color="#fffdf2"/>
+      <stop offset=".55" stop-color="#ffe4b8"/>
+      <stop offset="1" stop-color="#eaa367"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#fff7de" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fff7de" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="grain">
+      <feTurbulence baseFrequency=".8" numOctaves="2" seed="11" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .1 0"/>
+    </filter>
+  </defs>
+  <rect width="640" height="440" fill="url(#bg)"/>
+  <ellipse cx="370" cy="220" rx="230" ry="150" fill="url(#beam)" filter="url(#soft)"/>
+  <circle cx="330" cy="205" r="112" fill="url(#orb)" filter="url(#soft)"/>
+  <circle cx="330" cy="205" r="88" fill="url(#orb)"/>
+  <path d="M0 350c96-49 167-58 249-22s170 24 391-63v175H0Z" fill="#7f4638" opacity=".4"/>
+  <path d="M0 381c119-38 205-37 287 0s177 35 353-31v90H0Z" fill="#613329" opacity=".7"/>
+  <g fill="none" stroke="#fff3d5" stroke-width="1" opacity=".35">
+    <circle cx="330" cy="205" r="127"/>
+    <circle cx="330" cy="205" r="151"/>
+    <path d="M58 78h62M89 47v62M530 320h52M556 294v52"/>
+  </g>
+  <rect width="640" height="440" filter="url(#grain)"/>
+</svg>
