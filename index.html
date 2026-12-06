@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#071018" />
+    <meta name="color-scheme" content="dark light" />
+    <meta
+      name="description"
+      content="Неофициальная живая витрина Telegram UI Kit: React-компоненты в стиле Telegram, тёмная и светлая темы, формы, шторки и готовые сценарии."
+    />
+    <meta property="og:title" content="tgui showcase — неофициальная витрина Telegram UI Kit" />
+    <meta
+      property="og:description"
+      content="React-компоненты с характером Telegram. Живые примеры, исходный код и темизация в CSS-переменных. Неофициальный демо-проект."
+    />
+    <meta property="og:type" content="website" />
+    <title>tgui showcase — неофициальная витрина Telegram UI Kit</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <script>
+      (() => {
+        try {
+          const stored = localStorage.getItem('tgui-showcase-theme');
+          document.documentElement.dataset.theme = stored === 'light' ? 'light' : 'dark';
+        } catch (_) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+    <link rel="stylesheet" href="./assets/main.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Для интерактивной витрины нужен JavaScript.</noscript>
+    <script src="./assets/main.js"></script>
+  </body>
+</html>

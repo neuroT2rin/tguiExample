@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Абстрактный концертный постер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16113f"/>
+      <stop offset=".52" stop-color="#2b1d67"/>
+      <stop offset="1" stop-color="#0b1837"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffcf8b"/>
+      <stop offset=".32" stop-color="#ff9d57"/>
+      <stop offset=".72" stop-color="#f45477" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#6b2b89" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#49c5ff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#49c5ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arc" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#4ad6ff" stop-opacity=".15"/>
+      <stop offset=".45" stop-color="#7cf0d8" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#f7ff9b" stop-opacity=".2"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="grain">
+      <feTurbulence baseFrequency=".75" numOctaves="3" seed="7" type="fractalNoise"/>
+      <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .16 0"/>
+    </filter>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <circle cx="632" cy="130" r="270" fill="url(#glow)" filter="url(#blur)"/>
+  <circle cx="320" cy="250" r="188" fill="url(#sun)" filter="url(#blur)"/>
+  <circle cx="320" cy="250" r="112" fill="#ffb26b" opacity=".78"/>
+  <g fill="none" stroke="url(#arc)" stroke-linecap="round">
+    <path d="M-40 460C92 361 218 333 370 362s260 11 480-96" stroke-width="2.2"/>
+    <path d="M-20 491C125 388 252 366 392 396s259 1 452-105" stroke-width="1.2" opacity=".7"/>
+    <path d="M60 520c132-82 238-106 364-82s236-4 375-97" stroke-width=".8" opacity=".45"/>
+    <path d="M94 420c97-89 202-129 329-108s235 20 348-35" stroke-width="1" opacity=".4"/>
+  </g>
+  <g fill="none" stroke="#a9f9ff" stroke-linecap="round" opacity=".5">
+    <path d="M92 117h46M115 94v46" stroke-width="1.2"/>
+    <path d="M700 356h34M717 339v34" stroke-width="1"/>
+    <circle cx="570" cy="68" r="3" fill="#dffcff" stroke="none"/>
+    <circle cx="148" cy="340" r="2.4" fill="#dffcff" stroke="none"/>
+    <circle cx="754" cy="221" r="2" fill="#dffcff" stroke="none"/>
+  </g>
+  <g fill="#080b21" opacity=".42">
+    <path d="M0 520V395l90-22 72 32 75-60 77 48 77-87 74 60 85-28 83 34 82-73 85 49v172Z"/>
+  </g>
+  <rect width="800" height="520" filter="url(#grain)" opacity=".55"/>
+</svg>
